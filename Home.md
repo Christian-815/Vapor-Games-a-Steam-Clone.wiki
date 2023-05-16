@@ -1,1 +1,1 @@
-Welcome to the Capstone-Steam-Clone wiki!
+Welcome to the Vapor Games wiki!
