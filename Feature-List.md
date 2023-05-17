@@ -49,3 +49,7 @@
 ### DELETE
 
 * User should be able to DELETE their reviews.
+
+## Future features to implement
+
+### Search, User Profiles, Save for later
