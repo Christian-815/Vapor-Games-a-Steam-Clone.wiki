@@ -1,2 +1,2 @@
 
-![Schema updated](https://github.com/Christian-815/Capstone-Steam-Clone/assets/108007042/379d9432-24a7-4e9d-8bab-5fcd8cf3f971)
+![Schema updated new](https://github.com/Christian-815/Vapor-Games-a-Steam-Clone/assets/108007042/d8a830b7-6f77-4801-b54a-28cd86e14116)
