@@ -48,4 +48,4 @@
 
 ### DELETE
 
-* User should be able to DELETE their review.
+* User should be able to DELETE their reviews.
