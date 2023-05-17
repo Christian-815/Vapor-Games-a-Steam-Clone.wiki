@@ -1,10 +1,40 @@
-![Steam landpage](https://github.com/Christian-815/Capstone-Steam-Clone/assets/108007042/57c22103-76f4-416d-b3c4-9aac3b082951)
-![Steam gamelist](https://github.com/Christian-815/Capstone-Steam-Clone/assets/108007042/3f46f957-ec5a-4c3e-aa82-3ec7bc4149f6)
-![Steam single gamepage](https://github.com/Christian-815/Capstone-Steam-Clone/assets/108007042/943a42a4-220a-4c82-940b-87176a6dd306)
-![Steam lsitreviews](https://github.com/Christian-815/Capstone-Steam-Clone/assets/108007042/8cc2c286-738f-4016-9c19-150148576881)
-![Steam leave areview](https://github.com/Christian-815/Capstone-Steam-Clone/assets/108007042/1e02ca80-5c44-4ba5-aa89-d6b92728f593)
-![Steam shoppingcart](https://github.com/Christian-815/Capstone-Steam-Clone/assets/108007042/d46c62e1-1077-429f-9b12-faa041c91594)
-![Steam Library](https://github.com/Christian-815/Capstone-Steam-Clone/assets/108007042/ff46f774-e24d-4e75-a0b5-8775eafcb1f8)
-![Steam Sign in](https://github.com/Christian-815/Capstone-Steam-Clone/assets/108007042/e5335caa-e6a3-49e5-88fb-e44a3231ed42)
-![Steam signup](https://github.com/Christian-815/Capstone-Steam-Clone/assets/108007042/a282f2b7-a58b-4ad6-bdb8-fc4846ff62c4)
-![Steam userdropdown](https://github.com/Christian-815/Capstone-Steam-Clone/assets/108007042/06839d98-bd21-4d93-b27a-bc414b8ac468)
+## Home Page
+
+
+![Steam landpage](https://github.com/Christian-815/Vapor-Games-a-Steam-Clone/assets/108007042/1ee66bf9-a3f5-4cb2-acf1-5b54e7e39b62)
+![Steam gamelist](https://github.com/Christian-815/Vapor-Games-a-Steam-Clone/assets/108007042/26d5c2be-f1c3-4862-bafb-5f4dda1d1694)
+
+
+
+## Individual Game page 
+
+![Steam single gamepage](https://github.com/Christian-815/Vapor-Games-a-Steam-Clone/assets/108007042/3930be8a-6c1b-4d4b-8958-2d5e287cfb02)
+
+
+## Reviews
+
+![Steam lsitreviews](https://github.com/Christian-815/Vapor-Games-a-Steam-Clone/assets/108007042/71f367c9-6c08-4325-bfad-56e843a5555d)
+![Steam leave areview](https://github.com/Christian-815/Vapor-Games-a-Steam-Clone/assets/108007042/50dee7b5-6a62-4699-8cc7-33325c40a779)
+
+
+## User Cart
+
+![Steam shoppingcart](https://github.com/Christian-815/Vapor-Games-a-Steam-Clone/assets/108007042/a6511a9b-22c9-4b24-bf30-18e58cd313e6)
+
+
+## User Library 
+
+![Steam Library](https://github.com/Christian-815/Vapor-Games-a-Steam-Clone/assets/108007042/e8b244d6-e1bb-43ef-8b91-a68a3cc85782)
+
+## User SignIn
+
+![Steam Sign in](https://github.com/Christian-815/Vapor-Games-a-Steam-Clone/assets/108007042/8405b4b9-e591-4810-b3e1-c2755b2e4230)
+
+## User Sign up
+
+![Steam signup](https://github.com/Christian-815/Vapor-Games-a-Steam-Clone/assets/108007042/af2460d2-141a-4740-9838-c4489352c595)
+
+## User dropdown
+
+
+![Steam userdropdown](https://github.com/Christian-815/Vapor-Games-a-Steam-Clone/assets/108007042/162770d0-76a8-4691-a170-cad73cbb511c)
