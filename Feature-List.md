@@ -1,12 +1,5 @@
 # Features
 
-## Games
-
-### READ
-
-* User will be able to READ a list of games on the homepage and also READ each individual game's page.
-
-
 ## Library
 
 ### READ
